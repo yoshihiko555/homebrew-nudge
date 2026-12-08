@@ -7,6 +7,8 @@ cask "nudge-notion" do
   desc "Menu bar app for Notion tasks"
   homepage "https://github.com/yoshihiko555/Nudge"
 
+  depends_on :macos
+
   app "Nudge.app"
 
   # ad-hoc 署名のみで公証していないため、Gatekeeper に止められないようにダウンロード品の印を外す
